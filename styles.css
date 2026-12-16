@@ -1,0 +1,35 @@
+/* A split can contain tab groups, nested splits, or both. Keep only the
+   branch leading to the chosen group, without editing saved flex sizes. */
+.workspace-split:has(> .pane-zoom-fill) > :is(.workspace-split, .workspace-tabs):not(.pane-zoom-fill),
+.pane-zoom-fill > .workspace-leaf-resize-handle {
+  display: none !important;
+}
+
+.workspace-split > .pane-zoom-fill {
+  flex: 1 1 100% !important;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* Stacks have sticky headers interleaved with leaves and inline width limits. */
+.workspace-tabs.mod-stacked > .workspace-tab-container:has(> .pane-zoom-solo) > :is(.workspace-tab-header, .workspace-leaf):not(.pane-zoom-solo) {
+  display: none !important;
+}
+
+.workspace-tabs.mod-stacked > .workspace-tab-container > .pane-zoom-solo {
+  position: relative;
+  left: auto !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+  flex: 1 0 100%;
+}
+
+.workspace-tab-header-container > button.pane-zoom-restore {
+  align-self: center;
+  color: var(--text-accent);
+  -webkit-app-region: no-drag;
+}
+
+.workspace:has(> .pane-zoom-no-sidebars) > .workspace-split.mod-sidedock {
+  display: none !important;
+}

@@ -1,0 +1,10 @@
+{
+  "id": "pane-zoom",
+  "name": "Pane Zoom",
+  "version": "1.0.0",
+  "minAppVersion": "1.15.1",
+  "description": "Expand a tab group or a single stacked tab, then restore your split layout and sidebar positions.",
+  "author": "Overload119",
+  "authorUrl": "https://github.com/Overload119",
+  "isDesktopOnly": false
+}

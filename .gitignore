@@ -1,0 +1,4 @@
+.agent-harness/
+node_modules/
+main.js
+.DS_Store
